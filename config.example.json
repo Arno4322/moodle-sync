@@ -1,0 +1,32 @@
+{
+  "moodle_url": "https://moodle.lmu.de",
+  "login_url": "",
+  "ziel_ordner": "~/Uni",
+  "kurse": [
+    {
+      "id": 12345,
+      "name": "Analysis für Informatiker (WiSe 2026/27)",
+      "ordner": "Analysis",
+      "externe_seiten": []
+    },
+    {
+      "id": 67890,
+      "name": "Lineare Algebra (WiSe 2026/27)",
+      "ordner": "Lineare Algebra",
+      "externe_seiten": ["https://www.example-uni.de/~dozent/linalg/"]
+    }
+  ],
+  "kategorien": [
+    {"ordner": "Präsenz", "stichwoerter": "präsenz|praesenz|presence|in[- ]?class"},
+    {"ordner": "Übung", "stichwoerter": "übung|uebung|ubung|exercise|tutor|blatt|zettel|aufgabe|lösung|loesung|solution|hausaufgabe|homework|sheet|assignment|klausur|exam|quiz"},
+    {"ordner": "Vorlesung", "stichwoerter": "vorlesung|folie|slides|lecture|skript|script|kapitel|chapter|handout|(?<![a-z])vl(?![a-z])|organisator"}
+  ],
+  "standard_ordner": "Sonstiges",
+  "benutzername": "",
+  "zeitplan_uhrzeiten": ["08:00", "13:00", "19:00"],
+  "pause_sekunden": 0.4,
+  "neu_pruefen_nach_stunden": 20,
+  "login_fenster_warten_minuten": 10,
+  "max_dateigroesse_mb": 500,
+  "benachrichtigungen": true
+}

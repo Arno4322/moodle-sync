@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Niemals committen: persönliche Einstellungen, Sitzungen, Logs
+config.json
+session.json
+state.json
+*.log
+
+# macOS
+.DS_Store
